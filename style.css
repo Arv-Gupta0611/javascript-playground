@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f4f6;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+/* Main Container */
+
+.container {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 45px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* Header */
+
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 42px;
+    font-weight: 750;
+    color: #171717;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+    color: #888;
+}
+
+/* Form */
+
+form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 45px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    height: 55px;
+    padding: 0 18px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    background: #fafafa;
+}
+
+input:focus {
+    border-color: #555;
+    background: white;
+}
+
+button {
+    height: 55px;
+    padding: 0 25px;
+    border: none;
+    border-radius: 10px;
+    background: #222;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #444;
+    transform: translateY(-2px);
+}
+
+/* Task Section */
+
+.task-section {
+    width: 100%;
+}
+
+.task-section h2 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* Task List */
+
+#list {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+#list li {
+    width: 100%;
+    min-height: 58px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    background: #f8f8f8;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    color: #333;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#list li:hover {
+    background: #f0f0f0;
+    border-color: #ccc;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    input, button {
+        width: 100%;
+    }
+}
